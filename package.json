@@ -41,7 +41,7 @@
     "@headlessui/react": "^2.2.7",
     "@heroicons/react": "^2.2.0",
     "@netlify/functions": "^5.1.4",
-    "@next/third-parties": "~16.2.0",
+    "@next/third-parties": "~16.5.3",
     "@storyblok/react": "^5.4.22",
     "algoliasearch": "^5.37.0",
     "cnbuilder": "^3.1.0",
@@ -49,7 +49,7 @@
     "date-fns": "^4.1.0",
     "fuse.js": "^7.1.0",
     "motion": "^12.23.12",
-    "next": "~16.2.0",
+    "next": "~16.5.3",
     "react-instantsearch": "^7.16.3",
     "react-instantsearch-nextjs": "^1.1.2",
     "react-player": "^3.3.3",
@@ -65,7 +65,7 @@
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.1",
-    "@netlify/plugin-nextjs": "^5.15.9",
+    "@netlify/plugin-nextjs": "^5.16.13",
     "@stylistic/eslint-plugin": "^5.3.1",
     "@tailwindcss/container-queries": "^0.1.1",
     "@types/node": "^20",
@@ -76,7 +76,7 @@
     "decanter": "^7.5.3",
     "dotenv": "^17.3.1",
     "eslint": "^9.35.0",
-    "eslint-config-next": "~16.2.0",
+    "eslint-config-next": "~16.5.3",
     "netlify-plugin-vault-variables": "^3.0.1",
     "postcss": "^8.5.26",
     "tailwindcss": "^3.4.17",
@@ -92,5 +92,12 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/SU-SWS/ood_giving_site"
+  },
+  "allowScripts": {
+    "sharp@0.34.5": true,
+    "sharp@0.35.6": true,
+    "esbuild@0.28.0": true,
+    "esbuild@0.27.2": true,
+    "unrs-resolver@1.11.1": true
   }
 }
